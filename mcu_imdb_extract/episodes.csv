@@ -1,0 +1,483 @@
+tconst,parentTconst,seasonNumber,episodeNumber,primaryTitle,startYear,runtimeMinutes,titleType
+tt10161310,tt9140560,1,2,Don't Touch That Dial,2021,34,tvEpisode
+tt10161312,tt9140560,1,3,Now in Color,2021,30,tvEpisode
+tt10161316,tt9140560,1,4,We Interrupt This Program,2021,32,tvEpisode
+tt10161318,tt9140560,1,5,On a Very Special Episode...,2021,38,tvEpisode
+tt10161320,tt9140560,1,6,All-New Halloween Spooktacular!,2021,35,tvEpisode
+tt10161330,tt9140554,1,1,Glorious Purpose,2021,51,tvEpisode
+tt10161334,tt9140554,1,2,The Variant,2021,53,tvEpisode
+tt10161336,tt9140554,1,3,Lamentis,2021,42,tvEpisode
+tt10161338,tt9140554,1,5,Journey Into Mystery,2021,48,tvEpisode
+tt10161340,tt9140554,1,4,The Nexus Event,2021,48,tvEpisode
+tt10161342,tt9140554,1,6,For All Time. Always.,2021,45,tvEpisode
+tt10166574,tt10160804,1,1,Never Meet Your Heroes,2021,47,tvEpisode
+tt10166576,tt10160804,1,2,Hide and Seek,2021,49,tvEpisode
+tt10166578,tt10160804,1,4,"Partners, Am I Right?",2021,39,tvEpisode
+tt10166580,tt10160804,1,3,Echoes,2021,42,tvEpisode
+tt10166582,tt10160804,1,6,So This Is Christmas?,2021,61,tvEpisode
+tt10166584,tt10160804,1,5,Ronin,2021,44,tvEpisode
+tt10670784,tt10168312,1,1,What If... Captain Carter Were the First Avenger?,2021,31,tvEpisode
+tt11006864,tt10234724,1,1,The Goldfish Problem,2022,47,tvEpisode
+tt11261206,tt10857160,1,1,A Normal Amount of Rage,2022,35,tvEpisode
+tt11860740,tt10857164,1,1,Generation Why,2022,47,tvEpisode
+tt11950074,tt10234724,1,2,Summon the Suit,2022,50,tvEpisode
+tt11950082,tt10234724,1,4,The Tomb,2022,51,tvEpisode
+tt11950090,tt10234724,1,6,Gods and Monsters,2022,42,tvEpisode
+tt11950096,tt10234724,1,3,The Friendly Type,2022,50,tvEpisode
+tt11950098,tt10234724,1,5,Asylum,2022,47,tvEpisode
+tt11950110,tt10857164,1,2,Crushed,2022,49,tvEpisode
+tt11950112,tt10857164,1,3,Destined,2022,45,tvEpisode
+tt11950118,tt10857164,1,4,Seeing Red,2022,45,tvEpisode
+tt11950120,tt10857164,1,5,Time and Again,2022,38,tvEpisode
+tt11950122,tt10857164,1,6,No Normal,2022,47,tvEpisode
+tt11950134,tt10857160,1,2,Superhuman Law,2022,28,tvEpisode
+tt11950138,tt10857160,1,3,The People vs. Emil Blonsky,2022,32,tvEpisode
+tt11950140,tt10857160,1,4,Is This Not Real Magic?,2022,36,tvEpisode
+tt11950142,tt10857160,1,6,Just Jen,2022,29,tvEpisode
+tt11950144,tt10857160,1,5,"Mean, Green, and Straight Poured into These Jeans",2022,29,tvEpisode
+tt13106186,tt10168312,1,2,What If... T'Challa Became a Star-Lord?,2021,32,tvEpisode
+tt13106188,tt10168312,1,3,What If... The World Lost Its Mightiest Heroes?,2021,30,tvEpisode
+tt13106190,tt10168312,1,4,What If... Doctor Strange Lost His Heart Instead of His Hands?,2021,35,tvEpisode
+tt13106194,tt10168312,1,5,What If... Zombies?!,2021,32,tvEpisode
+tt13106196,tt10168312,1,6,What If... Killmonger Rescued Tony Stark?,2021,33,tvEpisode
+tt13106200,tt10168312,1,7,What If... Thor Were an Only Child?,2021,35,tvEpisode
+tt13106212,tt10168312,1,9,What If... The Watcher Broke His Oath?,2021,33,tvEpisode
+tt13221172,tt13157618,1,1,Resurrection,2023,53,tvEpisode
+tt13221890,tt13157618,1,2,Promises,2023,56,tvEpisode
+tt13776690,tt9140560,1,7,Breaking the Fourth Wall,2021,35,tvEpisode
+tt13776714,tt9140560,1,8,Previously On,2021,43,tvEpisode
+tt13778978,tt9140560,1,9,The Series Finale,2021,47,tvEpisode
+tt13820446,tt13623126,1,1,Take Me Home,2025,41,tvEpisode
+tt13841074,tt10857160,1,7,The Retreat,2022,32,tvEpisode
+tt13841076,tt10857160,1,8,Ribbit and Rip It,2022,36,tvEpisode
+tt13841098,tt10857160,1,9,Whose Show Is This?,2022,32,tvEpisode
+tt13848336,tt13157618,1,3,Betrayed,2023,42,tvEpisode
+tt13848338,tt13157618,1,4,Beloved,2023,36,tvEpisode
+tt13852640,tt13157618,1,5,Harvest,2023,37,tvEpisode
+tt13852642,tt13157618,1,6,Home,2023,37,tvEpisode
+tt14169970,tt10168312,2,1,What If... Nebula Joined the Nova Corps?,2023,30,tvEpisode
+tt14538992,tt13623126,1,2,Will the Real Natalie Please Stand Up?,2025,48,tvEpisode
+tt14539390,tt13623126,1,3,"We in Danger, Girl",2025,53,tvEpisode
+tt14539394,tt13623126,1,4,Bad Magic,2025,50,tvEpisode
+tt14539406,tt13623126,1,5,Karma's a Glitch,2025,57,tvEpisode
+tt14539408,tt13623126,1,6,The Past Is the Past,2025,40,tvEpisode
+tt14749248,tt13968252,1,1,Into the Lion's Den,2025,29,tvEpisode
+tt15046608,tt9140554,2,1,Ouroboros,2023,45,tvEpisode
+tt15090982,tt10168312,2,2,What If... Peter Quill Attacked Earth's Mightiest Heroes?,2023,31,tvEpisode
+tt15167138,tt10168312,2,3,What If... Happy Hogan Saved Christmas?,2023,29,tvEpisode
+tt15167142,tt10168312,2,4,What If... Iron Man Crashed Into the Grandmaster?,2023,33,tvEpisode
+tt15167144,tt10168312,2,5,What If... Captain Carter Fought the Hydra Stomper?,2023,32,tvEpisode
+tt15167146,tt10168312,2,6,What If... Kahhori Reshaped the World?,2023,33,tvEpisode
+tt15167148,tt10168312,2,7,What If... Hela Found the Ten Rings?,2023,30,tvEpisode
+tt15167150,tt10168312,2,8,What If... The Avengers Assembled in 1602?,2023,31,tvEpisode
+tt15167152,tt10168312,2,9,What If... Strange Supreme Intervened?,2023,32,tvEpisode
+tt15387948,tt10168312,1,8,What If... Ultron Won?,2021,28,tvEpisode
+tt16085792,tt16027074,1,1,Amazing Fantasy,2025,31,tvEpisode
+tt16175132,tt16027014,1,1,Episode #1.1,2025,35,tvEpisode
+tt16491682,tt15571732,1,1,Seekest Thou the Road,2024,40,tvEpisode
+tt18271344,tt9140554,2,3,1893,2023,54,tvEpisode
+tt18271346,tt9140554,2,2,Breaking Brad,2023,49,tvEpisode
+tt18271348,tt9140554,2,4,Heart of the TVA,2023,50,tvEpisode
+tt18271350,tt9140554,2,5,Science/Fiction,2023,45,tvEpisode
+tt18271352,tt9140554,2,6,Glorious Purpose,2023,56,tvEpisode
+tt19407628,tt13966962,1,1,Chafa,2023,49,tvEpisode
+tt20419694,tt18923754,1,1,Heaven's Half Hour,2025,61,tvEpisode
+tt21354246,tt16027074,2,1,Episode #2.1,2027,,tvEpisode
+tt21357476,tt18923754,1,2,Optics,2025,49,tvEpisode
+tt21357478,tt18923754,1,4,Sic Semper Systema,2025,51,tvEpisode
+tt21357480,tt18923754,1,8,Isle of Joy,2025,49,tvEpisode
+tt21357482,tt18923754,1,6,Excessive Force,2025,42,tvEpisode
+tt21357484,tt18923754,1,5,With Interest,2025,39,tvEpisode
+tt21357486,tt18923754,1,3,The Hollow of His Hand,2025,47,tvEpisode
+tt21357488,tt18923754,1,9,Straight to Hell,2025,57,tvEpisode
+tt21357490,tt18923754,1,7,Art for Art's Sake,2025,40,tvEpisode
+tt21357492,tt18923754,2,1,The Northern Star,2026,51,tvEpisode
+tt21357494,tt18923754,2,2,Shoot the Moon,2026,46,tvEpisode
+tt21357496,tt18923754,2,3,The Scales & the Sword,2026,47,tvEpisode
+tt21357498,tt18923754,2,5,The Grand Design,2026,50,tvEpisode
+tt21357500,tt18923754,2,4,Gloves Off,2026,51,tvEpisode
+tt21357502,tt18923754,2,6,Requiem,2026,49,tvEpisode
+tt21357504,tt18923754,2,7,The Hateful Darkness,2026,44,tvEpisode
+tt21357506,tt18923754,2,8,The Southern Cross,2026,51,tvEpisode
+tt21744882,tt10168312,3,1,What If... The Hulk Fought the Mech Avengers?,2024,29,tvEpisode
+tt21941138,tt21066182,1,1,Matinee,2026,33,tvEpisode
+tt23134204,tt23112594,1,1,No Strings,2026,53,tvEpisode
+tt27739622,tt21066182,1,8,Yucca Valley,2026,32,tvEpisode
+tt27739623,tt21066182,1,7,Kathy Friedman,2026,33,tvEpisode
+tt27774495,tt21066182,1,2,Self-Tape,2026,32,tvEpisode
+tt28633352,tt15571732,1,2,Circle Sewn with Fate/Unlock Thy Hidden Gate,2024,41,tvEpisode
+tt28785828,tt13966962,1,2,Lowak,2023,39,tvEpisode
+tt2912308,tt2364582,1,1,Pilot,2013,44,tvEpisode
+tt29258523,tt21066182,1,4,Doorman,2026,30,tvEpisode
+tt29762827,tt13966962,1,3,Tuklo,2024,42,tvEpisode
+tt29762828,tt13966962,1,4,Taloa,2024,39,tvEpisode
+tt29762830,tt13966962,1,5,Maya,2024,39,tvEpisode
+tt31260214,tt21066182,1,3,Pacoima,2026,32,tvEpisode
+tt31260217,tt21066182,1,5,Found Footage,2026,24,tvEpisode
+tt31260218,tt21066182,1,6,Callback,2026,34,tvEpisode
+tt3130186,tt2364582,1,3,The Asset,2013,43,tvEpisode
+tt3130816,tt2364582,1,2,0-8-4,2013,42,tvEpisode
+tt3218318,tt2364582,1,4,Eye-Spy,2013,43,tvEpisode
+tt3229400,tt2364582,1,5,Girl in the Flower Dress,2013,43,tvEpisode
+tt3229404,tt2364582,1,6,FZZT,2013,43,tvEpisode
+tt3229406,tt2364582,1,7,The Hub,2013,43,tvEpisode
+tt32368794,tt15571732,1,3,Through Many Miles/Of Tricks and Trials,2024,37,tvEpisode
+tt32368797,tt15571732,1,4,If I Can't Reach You/Let My Song Teach You,2024,41,tvEpisode
+tt32368801,tt15571732,1,5,Darkest Hour/Wake Thy Power,2024,30,tvEpisode
+tt32368805,tt15571732,1,6,Familiar by Thy Side,2024,47,tvEpisode
+tt32368809,tt15571732,1,7,Death's Hand in Mine,2024,35,tvEpisode
+tt32368811,tt15571732,1,8,Follow Me My Friend/To Glory at the End,2024,47,tvEpisode
+tt32368814,tt15571732,1,9,Maiden Mother Crone,2024,39,tvEpisode
+tt3252298,tt2364582,1,8,The Well,2013,43,tvEpisode
+tt3252318,tt2364582,1,10,The Bridge,2013,42,tvEpisode
+tt3252332,tt2364582,1,9,Repairs,2013,43,tvEpisode
+tt3307564,tt2364582,1,11,The Magical Place,2014,43,tvEpisode
+tt3307566,tt2364582,1,13,T.R.A.C.K.S.,2014,43,tvEpisode
+tt3307568,tt2364582,1,12,Seeds,2014,43,tvEpisode
+tt3330796,tt3322312,1,1,Into the Ring,2015,53,tvEpisode
+tt34376527,tt13968252,1,3,Lost and Found,2025,30,tvEpisode
+tt34376528,tt13968252,1,2,Legends and Lies,2025,31,tvEpisode
+tt34376529,tt13968252,1,4,The Last Panther,2025,29,tvEpisode
+tt34376535,tt16027014,1,2,Episode #1.2,2025,31,tvEpisode
+tt34376536,tt16027014,1,3,Episode #1.3,2025,30,tvEpisode
+tt34376537,tt16027014,1,4,Episode #1.4,2025,28,tvEpisode
+tt34561503,tt10168312,3,3,What If... The Red Guardian Stopped the Winter Soldier?,2024,30,tvEpisode
+tt34561504,tt10168312,3,5,What If... The Emergence Destroyed the Earth?,2024,31,tvEpisode
+tt34561505,tt10168312,3,4,What If... Howard the Duck Got Hitched?,2024,30,tvEpisode
+tt34561506,tt10168312,3,6,What If... 1872?,2024,30,tvEpisode
+tt34561507,tt10168312,3,8,What If... What If?,2024,32,tvEpisode
+tt34561508,tt10168312,3,2,What If... Agatha Went to Hollywood?,2024,28,tvEpisode
+tt34561509,tt10168312,3,7,What If... The Watcher Disappeared?,2024,25,tvEpisode
+tt3473818,tt2364582,1,15,Yes Men,2014,45,tvEpisode
+tt3476430,tt2364582,1,14,T.A.H.I.T.I.,2014,45,tvEpisode
+tt35051377,tt16027074,1,2,The Parker Luck,2025,29,tvEpisode
+tt35200818,tt16027074,1,3,Secret Identity Crisis,2025,32,tvEpisode
+tt35200821,tt16027074,1,4,Hitting the Big Time,2025,33,tvEpisode
+tt35200825,tt16027074,1,5,The Unicorn Unleashed!,2025,31,tvEpisode
+tt35200828,tt16027074,1,6,Duel with the Devil,2025,29,tvEpisode
+tt35200837,tt16027074,1,7,Scorpion Rising,2025,29,tvEpisode
+tt35200845,tt16027074,1,8,Tangled Web,2025,30,tvEpisode
+tt35200856,tt16027074,1,9,Hero or Menace,2025,31,tvEpisode
+tt35200865,tt16027074,1,10,If This Be My Destiny...,2025,33,tvEpisode
+tt3539224,tt2364582,1,16,End of the Beginning,2014,45,tvEpisode
+tt3539406,tt2364582,1,17,"Turn, Turn, Turn",2014,44,tvEpisode
+tt3609126,tt2364582,1,18,Providence,2014,45,tvEpisode
+tt3609154,tt2364582,1,19,The Only Light in the Darkness,2014,41,tvEpisode
+tt3609164,tt2364582,1,20,Nothing Personal,2014,41,tvEpisode
+tt3609168,tt2364582,1,21,Ragtag,2014,42,tvEpisode
+tt3609170,tt2364582,1,22,Beginning of the End,2014,44,tvEpisode
+tt3721000,tt2364582,2,1,Shadows,2014,43,tvEpisode
+tt37762854,tt16027074,3,1,Episode #3.1,,,tvEpisode
+tt38357746,tt18923754,3,1,Episode #3.1,2027,,tvEpisode
+tt38934465,tt23112594,1,2,Theseus,2026,45,tvEpisode
+tt38934479,tt23112594,1,3,Reboot,2026,52,tvEpisode
+tt38934485,tt23112594,1,4,Malware,2026,48,tvEpisode
+tt38934491,tt23112594,1,5,Firewall,2026,46,tvEpisode
+tt38934495,tt23112594,1,6,Deadlock,2026,54,tvEpisode
+tt38934500,tt23112594,1,7,Immolation,2026,62,tvEpisode
+tt38934502,tt23112594,1,8,Forever,2026,69,tvEpisode
+tt3915096,tt3322312,1,2,Cut Man,2015,53,tvEpisode
+tt3970174,tt2364582,2,5,A Hen in the Wolf House,2014,44,tvEpisode
+tt3976236,tt3475734,1,1,Now Is Not the End,2015,43,tvEpisode
+tt3997450,tt2364582,2,2,Heavy Is the Head,2014,42,tvEpisode
+tt3997452,tt2364582,2,4,Face My Enemy,2014,42,tvEpisode
+tt3997456,tt2364582,2,3,Making Friends and Influencing People,2014,43,tvEpisode
+tt4000782,tt3322312,1,3,Rabbit in a Snowstorm,2015,52,tvEpisode
+tt4061068,tt3322312,1,4,In the Blood,2015,52,tvEpisode
+tt4061074,tt3322312,1,5,World on Fire,2015,56,tvEpisode
+tt4065594,tt3322312,1,6,Condemned,2015,48,tvEpisode
+tt4078580,tt2364582,2,6,A Fractured House,2014,41,tvEpisode
+tt4082652,tt2364582,2,7,The Writing on the Wall,2014,42,tvEpisode
+tt4082656,tt2364582,2,8,The Things We Bury,2014,44,tvEpisode
+tt4110822,tt2364582,2,22,S.O.S. Part Two,2015,43,tvEpisode
+tt4120698,tt2364582,2,9,...Ye Who Enter Here,2014,43,tvEpisode
+tt4120702,tt2364582,2,10,What They Become,2014,43,tvEpisode
+tt4120704,tt2364582,2,11,Aftershocks,2015,43,tvEpisode
+tt4120714,tt2364582,2,12,Who You Really Are,2015,42,tvEpisode
+tt4120718,tt2364582,2,13,One of Us,2015,43,tvEpisode
+tt4120720,tt2364582,2,14,Love in the Time of HYDRA,2015,44,tvEpisode
+tt4120722,tt2364582,2,15,One Door Closes,2015,42,tvEpisode
+tt4120726,tt2364582,2,16,Afterlife,2015,44,tvEpisode
+tt4120730,tt2364582,2,17,Melinda,2015,42,tvEpisode
+tt4120734,tt2364582,2,19,The Dirty Half Dozen,2015,42,tvEpisode
+tt4120738,tt2364582,2,18,Frenemy of My Enemy,2015,43,tvEpisode
+tt4122454,tt2364582,2,20,Scars,2015,44,tvEpisode
+tt4122456,tt2364582,2,21,S.O.S. Part One,2015,43,tvEpisode
+tt4125394,tt3475734,1,2,Bridge and Tunnel,2015,41,tvEpisode
+tt4125398,tt3475734,1,3,Time and Tide,2015,41,tvEpisode
+tt4125400,tt3475734,1,4,The Blitzkrieg Button,2015,41,tvEpisode
+tt4125402,tt3475734,1,5,The Iron Ceiling,2015,43,tvEpisode
+tt4125404,tt3475734,1,6,A Sin to Err,2015,41,tvEpisode
+tt4125406,tt3475734,1,7,SNAFU,2015,41,tvEpisode
+tt4125408,tt3475734,1,8,Valediction,2015,42,tvEpisode
+tt4125416,tt3322312,1,7,Stick,2015,50,tvEpisode
+tt4125418,tt3322312,1,8,Shadows in the Glass,2015,53,tvEpisode
+tt4125420,tt3322312,1,9,Speak of the Devil,2015,58,tvEpisode
+tt4125422,tt3322312,1,10,Nelson v. Murdock,2015,57,tvEpisode
+tt4125424,tt3322312,1,12,The Ones We Leave Behind,2015,60,tvEpisode
+tt4125426,tt3322312,1,11,The Path of the Righteous,2015,59,tvEpisode
+tt4125428,tt3322312,1,13,Daredevil,2015,56,tvEpisode
+tt41519955,tt16027014,2,1,Marvel Zombies: Winter Soldier: Part 1,2027,,tvEpisode
+tt4162058,tt2357547,1,1,A.K.A. Ladies Night,2015,52,tvEpisode
+tt4162062,tt2357547,1,2,A.K.A. Crush Syndrome,2015,52,tvEpisode
+tt4162064,tt2357547,1,3,A.K.A. It's Called Whiskey,2015,54,tvEpisode
+tt4162066,tt2357547,1,4,A.K.A. 99 Friends,2015,49,tvEpisode
+tt4162072,tt2357547,1,5,A.K.A. The Sandwich Saved Me,2015,50,tvEpisode
+tt4162076,tt2357547,1,6,A.K.A. You're a Winner!,2015,54,tvEpisode
+tt4162078,tt2357547,1,8,A.K.A. WWJD?,2015,50,tvEpisode
+tt4162080,tt2357547,1,7,A.K.A. Top Shelf Perverts,2015,55,tvEpisode
+tt4162086,tt2357547,1,9,A.K.A. Sin Bin,2015,55,tvEpisode
+tt4162088,tt2357547,1,10,"A.K.A. 1,000 Cuts",2015,46,tvEpisode
+tt4162092,tt2357547,1,11,A.K.A. I've Got the Blues,2015,50,tvEpisode
+tt4162094,tt2357547,1,12,A.K.A. Take a Bloody Number,2015,54,tvEpisode
+tt4162096,tt2357547,1,13,A.K.A. Smile,2015,52,tvEpisode
+tt4174026,tt3322310,1,1,Snow Gives Way,2017,57,tvEpisode
+tt4174028,tt3322310,1,2,Shadow Hawk Takes Flight,2017,61,tvEpisode
+tt4174030,tt3322310,1,3,Rolling Thunder Cannon Punch,2017,59,tvEpisode
+tt4174066,tt3322310,1,4,Eight Diagram Dragon Palm,2017,54,tvEpisode
+tt4174070,tt3322310,1,5,Under Leaf Pluck Lotus,2017,56,tvEpisode
+tt4174072,tt3322310,1,6,Immortal Emerges from Cave,2017,53,tvEpisode
+tt4174074,tt3322310,1,7,Felling Tree with Roots,2017,58,tvEpisode
+tt4174078,tt3322310,1,8,The Blessing of Many Fractures,2017,55,tvEpisode
+tt4174080,tt3322310,1,9,The Mistress of All Agonies,2017,54,tvEpisode
+tt4174082,tt3322310,1,10,Black Tiger Steals Heart,2017,56,tvEpisode
+tt4174084,tt3322310,1,11,Lead Horse Back to Stable,2017,52,tvEpisode
+tt4174090,tt3322310,1,12,Bar the Big Boss,2017,50,tvEpisode
+tt4174096,tt3322310,1,13,Dragon Plays with Fire,2017,53,tvEpisode
+tt4179626,tt3322314,1,1,Moment of Truth,2016,55,tvEpisode
+tt4179628,tt3322314,1,2,Code of the Streets,2016,59,tvEpisode
+tt4179634,tt3322314,1,3,Who's Gonna Take the Weight?,2016,57,tvEpisode
+tt4179636,tt3322314,1,4,Step in the Arena,2016,53,tvEpisode
+tt4179642,tt3322314,1,5,Just to Get a Rep,2016,52,tvEpisode
+tt4179686,tt3322314,1,6,Suckas Need Bodyguards,2016,54,tvEpisode
+tt4179742,tt3322314,1,7,Manifest,2016,52,tvEpisode
+tt4179760,tt3322314,1,8,Blowin' Up the Spot,2016,49,tvEpisode
+tt4179772,tt3322314,1,9,DWYCK,2016,66,tvEpisode
+tt4179776,tt3322314,1,10,Take It Personal,2016,48,tvEpisode
+tt4179784,tt3322314,1,11,Now You're Mine,2016,52,tvEpisode
+tt4179798,tt3322314,1,12,Soliloquy of Chaos,2016,63,tvEpisode
+tt4179804,tt3322314,1,13,You Know My Steez,2016,46,tvEpisode
+tt4270062,tt4230076,1,1,The H Word,2017,51,tvEpisode
+tt4270066,tt4230076,1,2,Mean Right Hook,2017,44,tvEpisode
+tt4270076,tt4230076,1,3,Worst Behavior,2017,55,tvEpisode
+tt4270082,tt4230076,1,4,Royal Dragon,2017,45,tvEpisode
+tt4270086,tt4230076,1,5,Take Shelter,2017,50,tvEpisode
+tt4270094,tt4230076,1,6,"Ashes, Ashes",2017,51,tvEpisode
+tt4270098,tt4230076,1,7,Fish in the Jailhouse,2017,45,tvEpisode
+tt4270102,tt4230076,1,8,The Defenders,2017,57,tvEpisode
+tt4625048,tt3322312,2,1,Bang,2016,48,tvEpisode
+tt4667540,tt2364582,3,1,Laws of Nature,2015,44,tvEpisode
+tt4667544,tt3475734,2,1,The Lady in the Lake,2016,42,tvEpisode
+tt4706420,tt3475734,2,2,A View in the Dark,2016,42,tvEpisode
+tt4706428,tt3475734,2,3,Better Angels,2016,43,tvEpisode
+tt4706430,tt3475734,2,4,Smoke & Mirrors,2016,43,tvEpisode
+tt4706432,tt3475734,2,5,The Atomic Job,2016,42,tvEpisode
+tt4706434,tt3475734,2,6,Life of the Party,2016,43,tvEpisode
+tt4706436,tt3475734,2,7,Monsters,2016,43,tvEpisode
+tt4706440,tt3475734,2,8,The Edge of Mystery,2016,43,tvEpisode
+tt4706470,tt2364582,3,2,Purpose in the Machine,2015,43,tvEpisode
+tt4712924,tt3475734,2,9,A Little Song and Dance,2016,42,tvEpisode
+tt4718626,tt3475734,2,10,Hollywood Ending,2016,41,tvEpisode
+tt4727950,tt2364582,3,3,A Wanted (Inhu)Man,2015,42,tvEpisode
+tt4732884,tt2364582,3,4,Devils You Know,2015,43,tvEpisode
+tt4742110,tt2364582,3,5,"4,722 Hours",2015,43,tvEpisode
+tt4760490,tt2364582,3,6,Among Us Hide...,2015,42,tvEpisode
+tt4765060,tt2364582,3,7,Chaos Theory,2015,43,tvEpisode
+tt4769592,tt2364582,3,8,"Many Heads, One Tale",2015,43,tvEpisode
+tt4778366,tt2364582,3,9,Closure,2015,43,tvEpisode
+tt4786258,tt2364582,3,10,Maveth,2015,42,tvEpisode
+tt4794580,tt2364582,3,11,Bouncing Back,2016,43,tvEpisode
+tt4800060,tt2364582,3,12,The Inside Man,2016,43,tvEpisode
+tt4809604,tt2364582,3,13,Parting Shot,2016,42,tvEpisode
+tt4817432,tt3322312,2,2,Dogs to a Gunfight,2016,50,tvEpisode
+tt4819384,tt2364582,3,14,Watchdogs,2016,42,tvEpisode
+tt4829172,tt2364582,3,15,Spacetime,2016,43,tvEpisode
+tt4838204,tt2364582,3,16,Paradise Lost,2016,43,tvEpisode
+tt4842854,tt2364582,3,17,The Team,2016,43,tvEpisode
+tt48452162,tt16027014,2,2,Marvel Zombies: Winter Soldier: Part 2,2027,,tvEpisode
+tt48452163,tt16027014,3,2,Marvel Zombies: Fist of Khonshu: Part 2,2028,,tvEpisode
+tt48452164,tt16027014,3,1,Marvel Zombies: Fist of Khonshu: Part 1,2028,,tvEpisode
+tt48452165,tt16027014,4,2,Marvel Zombies: The Last Guardian: Part 2,2029,,tvEpisode
+tt48452166,tt16027014,4,1,Marvel Zombies: The Last Guardian: Part 1,2029,,tvEpisode
+tt4857186,tt2364582,3,18,The Singularity,2016,42,tvEpisode
+tt4871764,tt2364582,3,19,Failed Experiments,2016,41,tvEpisode
+tt4877412,tt2364582,3,20,Emancipation,2016,43,tvEpisode
+tt4883818,tt2364582,3,21,Absolution,2016,43,tvEpisode
+tt4899794,tt2364582,3,22,Ascension,2016,43,tvEpisode
+tt49205338,tt16027074,4,1,Episode #4.1,,,tvEpisode
+tt4935616,tt3322312,2,3,New York's Finest,2016,48,tvEpisode
+tt4947664,tt3322312,2,4,Penny and Dime,2016,60,tvEpisode
+tt4950308,tt3322312,2,5,Kinbaku,2016,56,tvEpisode
+tt4950310,tt3322312,2,7,Semper Fidelis,2016,56,tvEpisode
+tt4950312,tt3322312,2,6,Regrets Only,2016,56,tvEpisode
+tt4950314,tt3322312,2,9,Seven Minutes in Heaven,2016,59,tvEpisode
+tt4950318,tt3322312,2,10,The Man in the Box,2016,52,tvEpisode
+tt4950320,tt3322312,2,12,The Dark at the End of the Tunnel,2016,52,tvEpisode
+tt4950322,tt3322312,2,11,.380,2016,55,tvEpisode
+tt4950324,tt3322312,2,13,A Cold Day in Hell's Kitchen,2016,58,tvEpisode
+tt4950326,tt3322312,2,8,Guilty as Sin,2016,54,tvEpisode
+tt5349278,tt2357547,2,1,A.K.A. Start at the Beginning,2018,54,tvEpisode
+tt5349282,tt2357547,2,2,A.K.A. Freak Accident,2018,56,tvEpisode
+tt5349300,tt2357547,2,3,A.K.A. Sole Survivor,2018,55,tvEpisode
+tt5349302,tt2357547,2,4,A.K.A. God Help the Hobo,2018,50,tvEpisode
+tt5349312,tt2357547,2,5,A.K.A. The Octopus,2018,53,tvEpisode
+tt5349328,tt2357547,2,6,A.K.A. Facetime,2018,49,tvEpisode
+tt5349332,tt2357547,2,7,A.K.A. I Want Your Cray Cray,2018,54,tvEpisode
+tt5349338,tt2357547,2,8,A.K.A. Ain't We Got Fun,2018,50,tvEpisode
+tt5349342,tt2357547,2,9,"A.K.A. Shark in the Bathtub, Monster in the Bed",2018,50,tvEpisode
+tt5349348,tt2357547,2,10,A.K.A. Pork Chop,2018,55,tvEpisode
+tt5349356,tt2357547,2,11,A.K.A. Three Lives and Counting,2018,49,tvEpisode
+tt5349360,tt2357547,2,12,A.K.A. Pray for My Patsy,2018,47,tvEpisode
+tt5349376,tt2357547,2,13,A.K.A. Playland,2018,53,tvEpisode
+tt5518974,tt2364582,4,1,The Ghost,2016,43,tvEpisode
+tt5690490,tt5675620,1,1,3 AM,2017,51,tvEpisode
+tt5690496,tt5675620,1,2,Two Dead Men,2017,57,tvEpisode
+tt5690500,tt5675620,1,3,Kandahar,2017,58,tvEpisode
+tt5690506,tt5675620,1,4,Resupply,2017,49,tvEpisode
+tt5690514,tt5675620,1,5,Gunner,2017,55,tvEpisode
+tt5690526,tt5675620,1,6,The Judas Goat,2017,55,tvEpisode
+tt5690528,tt5675620,1,7,Crosshairs,2017,49,tvEpisode
+tt5690534,tt5675620,1,8,Cold Steel,2017,53,tvEpisode
+tt5690538,tt5675620,1,9,Front Toward Enemy,2017,54,tvEpisode
+tt5690544,tt5675620,1,10,Virtue of the Vicious,2017,49,tvEpisode
+tt5690548,tt5675620,1,11,Danger Close,2017,52,tvEpisode
+tt5690552,tt5675620,1,12,Home,2017,51,tvEpisode
+tt5690560,tt5675620,1,13,Memento Mori,2017,55,tvEpisode
+tt5902120,tt3322312,3,1,Resurrection,2018,53,tvEpisode
+tt5916264,tt2364582,4,2,Meet the New Boss,2016,43,tvEpisode
+tt5916458,tt2364582,4,3,Uprising,2016,42,tvEpisode
+tt5916482,tt2364582,4,4,Let Me Stand Next to Your Fire,2016,43,tvEpisode
+tt5916512,tt2364582,4,5,Lockup,2016,42,tvEpisode
+tt5916528,tt2364582,4,6,The Good Samaritan,2016,41,tvEpisode
+tt5916746,tt2364582,4,7,Deals with Our Devils,2016,43,tvEpisode
+tt5916754,tt2364582,4,8,The Laws of Inferno Dynamics,2016,42,tvEpisode
+tt5916768,tt2364582,4,9,Broken Promises,2017,43,tvEpisode
+tt5916774,tt2364582,4,10,The Patriot,2017,42,tvEpisode
+tt5916778,tt2364582,4,11,Wake Up,2017,42,tvEpisode
+tt5916782,tt2364582,4,12,Hot Potato Soup,2017,42,tvEpisode
+tt5916792,tt2364582,4,13,BOOM,2017,43,tvEpisode
+tt5916818,tt2364582,4,14,The Man Behind the Shield,2017,42,tvEpisode
+tt5916824,tt2364582,4,15,Self Control,2017,43,tvEpisode
+tt5916832,tt2364582,4,16,What If...,2017,42,tvEpisode
+tt5916836,tt2364582,4,17,Identity and Change,2017,43,tvEpisode
+tt5916840,tt2364582,4,18,No Regrets,2017,43,tvEpisode
+tt5916846,tt2364582,4,19,All the Madame's Men,2017,43,tvEpisode
+tt5916856,tt2364582,4,20,"Farewell, Cruel World!",2017,41,tvEpisode
+tt5916876,tt2364582,4,21,The Return,2017,43,tvEpisode
+tt5916882,tt2364582,4,22,World's End,2017,43,tvEpisode
+tt6312068,tt3322314,2,1,Soul Brother #1,2018,56,tvEpisode
+tt6401054,tt3322314,2,2,Straighten It Out,2018,55,tvEpisode
+tt6415098,tt3322314,2,3,Wig Out,2018,60,tvEpisode
+tt6741906,tt3322314,2,4,I Get Physical,2018,54,tvEpisode
+tt6741908,tt3322314,2,5,All Souled Out,2018,57,tvEpisode
+tt6741910,tt3322314,2,6,The Basement,2018,64,tvEpisode
+tt6741912,tt3322314,2,7,On and On,2018,55,tvEpisode
+tt6741914,tt3322314,2,8,"If It Ain't Rough, It Ain't Right",2018,55,tvEpisode
+tt6741916,tt3322314,2,9,For Pete's Sake,2018,59,tvEpisode
+tt6741918,tt3322314,2,10,The Main Ingredient,2018,59,tvEpisode
+tt6741920,tt3322314,2,11,The Creator,2018,56,tvEpisode
+tt6741922,tt3322314,2,12,Can't Front on Me,2018,62,tvEpisode
+tt6741924,tt3322314,2,13,They Reminisce Over You,2018,69,tvEpisode
+tt6741926,tt3322312,3,2,Please,2018,50,tvEpisode
+tt6741928,tt3322312,3,3,No Good Deed,2018,50,tvEpisode
+tt6741930,tt3322312,3,4,Blindsided,2018,54,tvEpisode
+tt6741932,tt3322312,3,5,The Perfect Game,2018,49,tvEpisode
+tt6741934,tt3322312,3,6,The Devil You Know,2018,54,tvEpisode
+tt6741936,tt3322312,3,7,Aftermath,2018,50,tvEpisode
+tt6741938,tt3322312,3,8,Upstairs/Downstairs,2018,50,tvEpisode
+tt6741940,tt3322312,3,9,Revelations,2018,54,tvEpisode
+tt6741942,tt3322312,3,10,Karen,2018,46,tvEpisode
+tt6741944,tt3322312,3,11,Reunion,2018,50,tvEpisode
+tt6741946,tt3322312,3,12,One Last Shot,2018,55,tvEpisode
+tt6741948,tt3322312,3,13,A New Napkin,2018,54,tvEpisode
+tt6878538,tt2364582,5,1,Orientation: Part 1,2017,42,tvEpisode
+tt7166218,tt3322310,2,1,The Fury of Iron Fist,2018,57,tvEpisode
+tt7178426,tt2364582,5,2,Orientation: Part 2,2017,43,tvEpisode
+tt7183060,tt2364582,5,3,A Life Spent,2017,42,tvEpisode
+tt7183068,tt2364582,5,4,A Life Earned,2017,43,tvEpisode
+tt7183072,tt2364582,5,5,Rewind,2017,42,tvEpisode
+tt7183078,tt2364582,5,6,Fun & Games,2018,42,tvEpisode
+tt7183084,tt2364582,5,7,Together or Not at All,2018,40,tvEpisode
+tt7183086,tt2364582,5,8,The Last Day,2018,42,tvEpisode
+tt7183090,tt2364582,5,9,Best Laid Plans,2018,41,tvEpisode
+tt7183092,tt2364582,5,10,Past Life,2018,42,tvEpisode
+tt7183100,tt2364582,5,11,All the Comforts of Home,2018,42,tvEpisode
+tt7183104,tt2364582,5,12,The Real Deal,2018,43,tvEpisode
+tt7183106,tt2364582,5,13,Principia,2018,42,tvEpisode
+tt7183112,tt2364582,5,14,The Devil Complex,2018,42,tvEpisode
+tt7183116,tt2364582,5,15,Rise and Shine,2018,43,tvEpisode
+tt7183120,tt2364582,5,16,Inside Voices,2018,42,tvEpisode
+tt7183126,tt2364582,5,17,The Honeymoon,2018,42,tvEpisode
+tt7183130,tt2364582,5,18,All Roads Lead...,2018,41,tvEpisode
+tt7183140,tt2364582,5,19,Option Two,2018,42,tvEpisode
+tt7183150,tt2364582,5,20,The One Who Will Save Us All,2018,42,tvEpisode
+tt7183156,tt2364582,5,21,The Force of Gravity,2018,43,tvEpisode
+tt7183160,tt2364582,5,22,The End,2018,43,tvEpisode
+tt7746006,tt5675620,2,1,Roadhouse Blues,2019,53,tvEpisode
+tt8007196,tt3322310,2,2,The City's Not for Burning,2018,53,tvEpisode
+tt8050238,tt5675620,2,2,Fight or Flight,2019,55,tvEpisode
+tt8051660,tt3322310,2,3,This Deadly Secret...,2018,52,tvEpisode
+tt8051684,tt3322310,2,4,Target: Iron Fist,2018,53,tvEpisode
+tt8051692,tt3322310,2,5,Heart of the Dragon,2018,55,tvEpisode
+tt8051700,tt3322310,2,6,The Dragon Dies at Dawn,2018,51,tvEpisode
+tt8051704,tt3322310,2,7,Morning of the Mindstorm,2018,54,tvEpisode
+tt8051706,tt3322310,2,8,Citadel on the Edge of Vengeance,2018,49,tvEpisode
+tt8051708,tt3322310,2,9,War Without End,2018,50,tvEpisode
+tt8051710,tt3322310,2,10,A Duel of Iron,2018,52,tvEpisode
+tt8230684,tt5675620,2,3,Trouble the Water,2019,51,tvEpisode
+tt8272228,tt2357547,3,1,A.K.A. The Perfect Burger,2019,51,tvEpisode
+tt8390538,tt5675620,2,9,Flustercluck,2019,58,tvEpisode
+tt8416608,tt2364582,6,1,Missing Pieces,2019,42,tvEpisode
+tt8416896,tt2364582,6,2,Window of Opportunity,2019,43,tvEpisode
+tt8416904,tt2364582,6,3,Fear and Loathing on the Planet of Kitson,2019,43,tvEpisode
+tt8416910,tt2364582,6,4,Code Yellow,2019,41,tvEpisode
+tt8416912,tt2364582,6,5,The Other Thing,2019,42,tvEpisode
+tt8416914,tt2364582,6,6,Inescapable,2019,42,tvEpisode
+tt8416916,tt2364582,6,7,Toldja,2019,42,tvEpisode
+tt8422650,tt2364582,6,8,Collision Course (Part I),2019,42,tvEpisode
+tt8422652,tt2364582,6,9,Collision Course (Part II),2019,42,tvEpisode
+tt8422656,tt2364582,6,10,Leap,2019,42,tvEpisode
+tt8422660,tt2364582,6,11,From the Ashes,2019,42,tvEpisode
+tt8422664,tt2364582,6,12,The Sign,2019,41,tvEpisode
+tt8422666,tt2364582,6,13,New Life,2019,43,tvEpisode
+tt8581084,tt5675620,2,8,My Brother's Keeper,2019,49,tvEpisode
+tt8639358,tt5675620,2,10,The Dark Hearts of Men,2019,47,tvEpisode
+tt8682974,tt2357547,3,2,A.K.A. You're Welcome,2019,55,tvEpisode
+tt8709448,tt5675620,2,5,One-Eyed Jacks,2019,51,tvEpisode
+tt8737922,tt5675620,2,11,The Abyss,2019,55,tvEpisode
+tt8737924,tt5675620,2,12,Collision Course,2019,50,tvEpisode
+tt8737926,tt5675620,2,13,The Whirlwind,2019,58,tvEpisode
+tt8762254,tt5675620,2,4,Scar Tissue,2019,58,tvEpisode
+tt8762262,tt5675620,2,6,Nakazat,2019,57,tvEpisode
+tt8762270,tt5675620,2,7,One Bad Day,2019,52,tvEpisode
+tt8960480,tt2357547,3,3,A.K.A. I Have No Spleen,2019,56,tvEpisode
+tt8960486,tt2357547,3,4,A.K.A. Customer Service is Standing By,2019,45,tvEpisode
+tt8978254,tt2357547,3,5,A.K.A. I Wish,2019,53,tvEpisode
+tt9007560,tt2357547,3,6,A.K.A. Sorry Face,2019,53,tvEpisode
+tt9046968,tt2357547,3,7,A.K.A. The Double Half-Wappinger,2019,50,tvEpisode
+tt9212984,tt9208876,1,1,New World Order,2021,47,tvEpisode
+tt9212988,tt9208876,1,2,The Star-Spangled Man,2021,47,tvEpisode
+tt9212992,tt9208876,1,3,Power Broker,2021,51,tvEpisode
+tt9212994,tt9208876,1,4,The Whole World Is Watching,2021,51,tvEpisode
+tt9212996,tt9208876,1,5,Truth,2021,57,tvEpisode
+tt9212998,tt9208876,1,6,"One World, One People",2021,49,tvEpisode
+tt9238320,tt2357547,3,10,A.K.A. Hero Pants,2019,50,tvEpisode
+tt9257820,tt2357547,3,11,A.K.A. Hellcat,2019,48,tvEpisode
+tt9292314,tt2364582,7,1,The New Deal,2020,43,tvEpisode
+tt9307248,tt2364582,7,2,Know Your Onions,2020,42,tvEpisode
+tt9307250,tt2364582,7,3,Alien Commies from the Future!,2020,42,tvEpisode
+tt9307252,tt2364582,7,4,Out of the Past,2020,43,tvEpisode
+tt9307254,tt2364582,7,5,A Trout in the Milk,2020,42,tvEpisode
+tt9307256,tt2364582,7,6,Adapt or Die,2020,43,tvEpisode
+tt9307258,tt2364582,7,7,The Totally Excellent Adventures of Mack and the D,2020,43,tvEpisode
+tt9307260,tt2364582,7,8,"After, Before",2020,42,tvEpisode
+tt9307262,tt2364582,7,9,As I Have Always Been,2020,43,tvEpisode
+tt9307264,tt2364582,7,10,Stolen,2020,41,tvEpisode
+tt9307266,tt2364582,7,11,Brand New Day,2020,43,tvEpisode
+tt9307268,tt2364582,7,12,The End Is at Hand,2020,43,tvEpisode
+tt9341012,tt2357547,3,8,A.K.A. Camera Friendly,2019,44,tvEpisode
+tt9341014,tt2357547,3,9,A.K.A. I Did Something Today,2019,51,tvEpisode
+tt9341016,tt2357547,3,12,A.K.A. A Lotta Worms,2019,49,tvEpisode
+tt9341018,tt2357547,3,13,A.K.A. Everything,2019,51,tvEpisode
+tt9535202,tt2364582,7,13,What We're Fighting For,2020,43,tvEpisode
+tt9601584,tt9140560,1,1,Filmed Before a Live Studio Audience,2021,27,tvEpisode
