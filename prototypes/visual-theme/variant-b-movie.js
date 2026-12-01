@@ -32,8 +32,24 @@
   .mb-sec { padding: 30px 40px 10px; max-width: 1400px; }
   .mb-sec h2 { font: 400 34px/1 "Bebas Neue", sans-serif; letter-spacing: .04em; margin: 0 0 14px; display: flex; align-items: baseline; gap: 14px; }
   .mb-sec h2 small { font: 15px "Archivo Narrow", sans-serif; color: #b9aaa7; letter-spacing: 0; }
-  .rail { display: grid; grid-auto-flow: column; grid-auto-columns: 150px; gap: 16px; overflow-x: auto; padding: 4px 2px 18px; scroll-snap-type: x proximity; scrollbar-color: #6b2a3a transparent; }
+  .rail { display: grid; grid-auto-flow: column; grid-auto-columns: 150px; gap: 16px; overflow-x: auto; padding: 4px 2px 6px; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; }
+  .rail::-webkit-scrollbar { display: none; }
   .rail.wide { grid-auto-columns: 260px; }
+  /* carousel: arrows page by one visible width; edge fades show there is more; dots show position */
+  .carousel { position: relative; }
+  .carousel::before, .carousel::after { content: ""; position: absolute; top: 0; bottom: 34px; width: 70px; z-index: 1; pointer-events: none; transition: opacity .2s; }
+  .carousel::before { left: 0; background: linear-gradient(90deg, #2B0B14, transparent); }
+  .carousel::after { right: 0; background: linear-gradient(270deg, #2B0B14, transparent); }
+  .carousel.at-start::before, .carousel.at-end::after { opacity: 0; }
+  .car-btn { position: absolute; top: calc(50% - 40px); z-index: 2; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #FFC857; background: rgba(20,6,10,.85);
+    color: #FFC857; font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; transition: opacity .2s, background .2s; }
+  .car-btn:hover { background: #FFC857; color: #14060A; }
+  .car-btn.prev { left: -6px; } .car-btn.next { right: -6px; }
+  .car-btn[disabled] { opacity: 0; pointer-events: none; }
+  .car-dots { display: flex; justify-content: center; gap: 8px; height: 34px; align-items: center; }
+  .car-dots button { width: 22px; height: 4px; padding: 0; border: 0; border-radius: 2px; background: #6b2a3a; cursor: pointer; }
+  .car-dots button[aria-current=true] { background: #FFC857; width: 34px; }
+  @media (prefers-reduced-motion: reduce) { .rail { scroll-behavior: auto; } }
   .card { scroll-snap-align: start; font-size: 15px; line-height: 1.3; }
   .card img { width: 100%; display: block; border-radius: 4px; margin-bottom: 8px; transition: transform .2s; }
   .card:hover img { transform: translateY(-3px); }
@@ -44,8 +60,9 @@
     font-size: 15px; line-height: 1.25; letter-spacing: .02em; transform: scaleY(1.35); transform-origin: top; padding-bottom: 20px; }
   .billing .r { font-size: 11px; color: #9c8d8a; margin: 0 4px 0 12px; } .billing .p { font-weight: 700; color: #ECE9E4; }
   .billing-wrap { padding: 10px 40px 40px; border-top: 1px solid rgba(255,200,87,.15); }
-  .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1px; background: rgba(255,255,255,.08); border-radius: 6px; overflow: hidden; }
-  .facts div { background: #2B0B14; padding: 14px 16px; } .facts dt { color: #b9aaa7; font-size: 14px; } .facts dd { margin: 0; font: 400 30px/1.1 "Bebas Neue", sans-serif; letter-spacing: .03em; }
+  /* flex-wrap with grow: the last row's cells stretch to fill it, so no empty block is left over */
+  .facts { display: flex; flex-wrap: wrap; gap: 1px; background: rgba(255,255,255,.08); border-radius: 6px; overflow: hidden; margin: 0; }
+  .facts div { flex: 1 1 200px; background: #2B0B14; padding: 14px 16px; } .facts dt { color: #b9aaa7; font-size: 14px; } .facts dd { margin: 0; font: 400 30px/1.1 "Bebas Neue", sans-serif; letter-spacing: .03em; }
   .eps .card img { aspect-ratio: 16/9; object-fit: cover; } .eps .cur img { outline: 3px solid #FFC857; }
   .wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 22px 16px; }
   .seg { display: inline-flex; border: 1px solid #8a5a66; border-radius: 999px; overflow: hidden; margin-left: 12px; }
@@ -148,10 +165,44 @@
       ${rows.length > shown.length ? `<p style="text-align:center;margin:30px"><button class="mb-btn ghost" data-more>Show more</button></p>` : ""}</section>`;
   }
 
+  // Wrap a .rail in carousel chrome: prev/next arrows that page by one visible width, edge fades, and position dots.
+  function carousel(rail) {
+    const wrap = document.createElement("div");
+    wrap.className = "carousel";
+    rail.replaceWith(wrap);
+    wrap.innerHTML = `<button class="car-btn prev" aria-label="Previous">‹</button><button class="car-btn next" aria-label="Next">›</button><div class="car-dots"></div>`;
+    wrap.insertBefore(rail, wrap.querySelector(".car-dots"));
+    const prev = wrap.querySelector(".prev"), next = wrap.querySelector(".next"), dots = wrap.querySelector(".car-dots");
+    const pageW = () => Math.max(1, rail.clientWidth - 40);
+    const pages = () => { const max = rail.scrollWidth - rail.clientWidth; return max <= 2 ? 1 : 1 + Math.ceil(max / pageW()); };
+    const go = (x) => rail.scrollTo({ left: x });
+    prev.onclick = () => go(rail.scrollLeft - pageW());
+    next.onclick = () => go(rail.scrollLeft + pageW());
+    function update() {
+      const max = rail.scrollWidth - rail.clientWidth, n = pages();
+      const atStart = rail.scrollLeft <= 2, atEnd = rail.scrollLeft >= max - 2;
+      prev.disabled = atStart; next.disabled = atEnd;
+      wrap.classList.toggle("at-start", atStart); wrap.classList.toggle("at-end", atEnd);
+      const cur = atEnd ? n - 1 : Math.round(rail.scrollLeft / pageW());
+      if (dots.children.length !== (n > 1 ? n : 0)) {
+        dots.innerHTML = n > 1 ? Array.from({ length: n }, (_, i) => `<button aria-label="Page ${i + 1} of ${n}"></button>`).join("") : "";
+        [...dots.children].forEach((d, i) => (d.onclick = () => go(Math.min(i * pageW(), max))));
+      }
+      [...dots.children].forEach((d, i) => d.setAttribute("aria-current", String(i === cur)));
+    }
+    rail.addEventListener("scroll", update, { passive: true });
+    new ResizeObserver(update).observe(rail);
+    // On an episode page, start the season carousel at the current episode.
+    const cur = rail.querySelector(".cur");
+    if (cur) rail.scrollLeft = Math.max(0, cur.offsetLeft - rail.offsetLeft - 40);
+    update();
+  }
+
   P.register("B", {
     render(r, rec) { return { person, character, movie, episode, browse }[r.page](r, rec); },
     missing(r) { return `${nav()}<section class="mb-sec" style="padding-top:140px"><h1 class="mb-title">Not showing</h1><p class="mb-lede">This ${esc(r.page)} isn't in the prototype's data slice. Pick a page from the bar below.</p></section>`; },
     wire(root, r, rec) {
+      root.querySelectorAll(".rail").forEach(carousel);
       const open = (pane) => {
         document.body.classList.add("open");
         root.querySelectorAll("[data-pane]").forEach((p) => (p.hidden = p.dataset.pane !== pane));
