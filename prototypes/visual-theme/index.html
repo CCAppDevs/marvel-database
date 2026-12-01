@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!--
+  PROTOTYPE, throw away. Answers ticket "Which visual theme and page layouts should the site use?"
+  Three structurally different variants on one page, switchable via ?variant=A|B|C:
+    A  Comic book       panel-grid layout, inline editing
+    B  Movie            full-bleed hero + rails + billing block, drawer editing
+    C  Marvel-inspired  sidebar + tabs + dense tables, separate edit page (no official logos/marks)
+  Pages via ?page=person|character|movie|episode|browse&id=N. Real data from marvel.db (export_data.py);
+  all images are placeholders; edits live in memory only.
+  Run: double-click this file (or `python -m http.server` in this folder).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&family=Bebas+Neue&family=Archivo+Narrow:wght@400;500;700&family=Barlow+Condensed:wght@500;700;800;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Prototype chrome only: the switcher bar and picker mechanics. Variant looks live in variant-*.js. */
+  #proto-bar { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 9999;
+    font: 13px/1.3 system-ui, sans-serif; color: #fff; background: #1d1d28; border: 2px solid #8af;
+    border-radius: 999px; box-shadow: 0 6px 24px rgba(0,0,0,.45); padding: 6px 10px; max-width: calc(100vw - 20px); }
+  #proto-bar .pb-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: center; }
+  #proto-bar button, #proto-bar select { font: inherit; color: #fff; background: #33334a; border: 1px solid #556; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+  #proto-bar button:focus-visible, #proto-bar select:focus-visible { outline: 2px solid #8af; outline-offset: 2px; }
+  #proto-bar .pb-label { min-width: 220px; text-align: center; }
+  #proto-bar .pb-label b { color: #8af; margin-right: 4px; }
+  #proto-bar .pb-log { margin: 8px 6px 4px; padding-left: 20px; max-height: 160px; overflow: auto; border-radius: 0; }
+  .pk { position: relative; }
+  .pk-list { position: absolute; left: 0; right: 0; top: 100%; z-index: 50; max-height: 260px; overflow: auto; margin: 0; padding: 0; list-style: none; }
+  .pk-opt, .pk-empty { padding: 6px 10px; cursor: pointer; }
+  .pk-opt small { opacity: .7; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="data.js"></script>
+<script src="shared.js"></script>
+<script src="variant-a-comic.js"></script>
+<script src="variant-b-movie.js"></script>
+<script src="variant-c-marvel.js"></script>
+<script>P.render();</script>
+</body>
+</html>
