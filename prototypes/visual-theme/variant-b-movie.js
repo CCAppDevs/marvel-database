@@ -9,6 +9,7 @@
   };
 
   const css = `
+  html[data-variant=B] { --below-nav: 112px; }
   html[data-variant=B] body { margin: 0; background: #2B0B14; color: #ECE9E4; font: 17px/1.5 "Archivo Narrow", "Arial Narrow", sans-serif; }
   html[data-variant=B] a { color: inherit; text-decoration: none; } html[data-variant=B] a:hover { color: #FFC857; }
   html[data-variant=B] :focus-visible { outline: 2px solid #FFC857; outline-offset: 3px; }
@@ -16,10 +17,10 @@
   .mb-mark { font: 28px/1 "Bebas Neue", sans-serif; letter-spacing: .12em; color: #FFC857; padding: 6px 14px; border: 2px solid #FFC857; border-radius: 6px;
     box-shadow: 0 0 0 4px #2B0B14, 0 0 0 6px rgba(255,200,87,.5); }
   .mb-nav nav { display: flex; gap: 26px; font-size: 16px; letter-spacing: .04em; }
-  .mb-hero { position: relative; min-height: 560px; display: flex; align-items: flex-end; padding: 120px 40px 48px; overflow: hidden; isolation: isolate; }
+  .mb-hero { position: relative; display: flex; padding: var(--below-nav) 40px 48px; overflow: hidden; isolation: isolate; }
   .mb-backdrop { position: absolute; inset: -40px; z-index: -2; background-size: cover; background-position: center; filter: blur(28px) saturate(1.2); opacity: .7; }
   .mb-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(43,11,20,.2) 0%, rgba(43,11,20,.75) 55%, #2B0B14 100%), linear-gradient(90deg, rgba(20,6,10,.85), transparent 70%); }
-  .mb-hero-inner { display: flex; gap: 40px; align-items: flex-end; max-width: 1200px; width: 100%; }
+  .mb-hero-inner { display: flex; gap: 40px; align-items: center; max-width: 1200px; width: 100%; }
   .mb-poster { width: 240px; flex: none; border-radius: 4px; box-shadow: 0 30px 60px rgba(0,0,0,.6); }
   .mb-poster.wide { width: 420px; }
   .mb-title { font: 400 clamp(56px, 9vw, 128px)/.86 "Bebas Neue", sans-serif; letter-spacing: .01em; margin: 0 0 16px; }
@@ -158,7 +159,7 @@
   function browse(r) {
     const rows = P.browseRows(r), shown = rows.slice(0, r.n);
     const seg = (v, l) => `<button data-filter="${v}" aria-pressed="${r.filter === v}">${l}</button>`;
-    return `${nav()}<section class="mb-sec" style="padding-top:110px"><h1 class="mb-title" style="font-size:96px">People</h1>
+    return `${nav()}<section class="mb-sec" style="padding-top:var(--below-nav)"><h1 class="mb-title" style="font-size:96px">People</h1>
       <input class="mb-search" data-q type="search" value="${esc(r.q)}" placeholder="Search ${P.D.personIndex.length} people" aria-label="Search people">
       <span class="seg">${seg("all", "Everyone")}${seg("cast", "Cast")}${seg("crew", "Crew")}</span> <span style="color:#b9aaa7;margin-left:10px">${rows.length} found</span></section>
       <section class="mb-sec"><div class="wall">${shown.map((p) => `<div class="card">${img(p.name, "portrait", PAL.person)}<span class="n">${personLink(p.id, p.name)}</span><span class="s">${p.castCount} cast · ${p.crewCount} crew</span></div>`).join("")}</div>
@@ -200,7 +201,7 @@
 
   P.register("B", {
     render(r, rec) { return { person, character, movie, episode, browse }[r.page](r, rec); },
-    missing(r) { return `${nav()}<section class="mb-sec" style="padding-top:140px"><h1 class="mb-title">Not showing</h1><p class="mb-lede">This ${esc(r.page)} isn't in the prototype's data slice. Pick a page from the bar below.</p></section>`; },
+    missing(r) { return `${nav()}<section class="mb-sec" style="padding-top:var(--below-nav)"><h1 class="mb-title">Not showing</h1><p class="mb-lede">This ${esc(r.page)} isn't in the prototype's data slice. Pick a page from the bar below.</p></section>`; },
     wire(root, r, rec) {
       root.querySelectorAll(".rail").forEach(carousel);
       const open = (pane) => {
