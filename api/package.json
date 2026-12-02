@@ -7,7 +7,9 @@
     "dev": "tsx watch src/server.ts",
     "start": "tsx src/server.ts",
     "build": "tsc -p .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "db:dump": "tsx src/dump-cli.ts dump",
+    "db:verify": "tsx src/dump-cli.ts verify"
   },
   "dependencies": {
     "@fastify/type-provider-typebox": "6.3.0",

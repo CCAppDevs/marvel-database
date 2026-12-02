@@ -10,7 +10,9 @@
     "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev -w @marvel/api\" \"npm run start -w web\"",
     "build": "npm run build --workspaces --if-present",
     "test": "npm test --workspaces --if-present",
-    "e2e": "playwright test -c e2e"
+    "e2e": "playwright test -c e2e",
+    "db:dump": "npm run db:dump -w @marvel/api",
+    "db:verify": "npm run db:verify -w @marvel/api"
   },
   "devDependencies": {
     "@playwright/test": "1.65.2",

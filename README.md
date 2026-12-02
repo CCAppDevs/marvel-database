@@ -24,3 +24,14 @@ npm run build   # type-checks shared and api, builds web into web/dist/web
 ```
 
 The Angular dev server proxies `/api` and `/images` to the API (`web/proxy.conf.json`), so the site and the API share one origin. The API opens `marvel.db` at the repo root regardless of the working directory.
+
+## The database and marvel.sql
+
+`marvel.db` is the source of truth ([ADR 0001](docs/adr/0001-database-is-source-of-truth.md)). `marvel.sql` is a full dump generated from it: the schema as SQLite stores it, then one INSERT per row, tables parents first and rows ordered by primary key, so the same database always gives the same bytes. Don't edit `marvel.sql` by hand; the API rewrites it after every save.
+
+```sh
+npm run db:dump     # regenerate marvel.sql from marvel.db
+npm run db:verify   # rebuild a scratch db from marvel.sql and compare schema and every row with marvel.db
+```
+
+To rebuild a database from the dump: `sqlite3 new.db < marvel.sql`.
