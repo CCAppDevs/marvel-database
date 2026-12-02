@@ -20,6 +20,10 @@ _Avoid_: Role (the table name), part
 A Person working on a Movie, Series or Episode in a named crew role, such as Director or Screenwriter.
 _Avoid_: Job, staff
 
+**Team**:
+A named group of Characters, such as the Avengers.
+_Avoid_: Group, squad
+
 **Cast** / **Crew**:
 Views over People: those with at least one Cast credit, or at least one Crew credit. A Person may be both.
 
