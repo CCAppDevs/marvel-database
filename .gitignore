@@ -2,3 +2,8 @@ imdb_raw/
 mcu_imdb_extract.zip
 __pycache__/
 images/
+node_modules/
+dist/
+.angular/
+test-results/
+playwright-report/

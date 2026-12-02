@@ -1,0 +1,19 @@
+{
+  "name": "@marvel/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeBox schemas and types shared by api and web.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "typebox": "1.4.7"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}

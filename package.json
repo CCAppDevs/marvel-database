@@ -1,0 +1,23 @@
+{
+  "name": "marvel-database",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,magenta \"npm run dev -w @marvel/api\" \"npm run start -w web\"",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm test --workspaces --if-present",
+    "e2e": "playwright test -c e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "concurrently": "10.1.0",
+    "typescript": "~6.0.3"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
+  }
+}
