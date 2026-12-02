@@ -1,0 +1,146 @@
+@if (person(); as p) {
+  <app-hero kind="person" [name]="p.name" [image]="p.image">
+    <div class="hero-meta">
+      @if (born()) {
+        <span>Born <b>{{ born() }}</b></span>
+      }
+      @if (p.birthPlace) {
+        <span>in <b>{{ p.birthPlace }}</b></span>
+      }
+      @if (died()) {
+        <span>Died <b>{{ died() }}</b></span>
+      }
+      @if (p.professions.length) {
+        <span>
+          @for (pr of p.professions; track pr.id; let last = $last) {
+            <b>{{ pr.name }}</b>{{ last ? '' : ', ' }}
+          }
+        </span>
+      }
+    </div>
+    @if (p.birthName && p.birthName !== p.name) {
+      <p class="hero-lede">{{ sentence('Born ' + p.birthName) }}</p>
+    }
+    @if (p.imdbId) {
+      <a class="btn ghost" [href]="'https://www.imdb.com/name/' + p.imdbId + '/'" target="_blank" rel="noopener">
+        IMDb
+      </a>
+    }
+  </app-hero>
+
+  @if (p.cast.movies.length) {
+    <section class="section">
+      <h2>Movies <small>{{ plural(p.cast.movies.length, 'Movie') }} with Cast credits</small></h2>
+      <app-carousel label="Movies">
+        @for (m of p.cast.movies; track m.id) {
+          <div class="card">
+            <a [routerLink]="['/movies', m.id]" tabindex="-1">
+              <app-record-image kind="movie" [name]="m.title" [image]="m.image" />
+            </a>
+            <a class="n" [routerLink]="['/movies', m.id]">{{ m.title }}</a>
+            <span class="s">
+              as
+              @for (c of m.characters; track c.id + voice(c); let last = $last) {
+                <a [routerLink]="['/characters', c.id]">{{ c.name }}</a>{{ voice(c) }}{{ last ? '' : ' / ' }}
+              }
+              @if (m.year) {
+                · {{ m.year }}
+              }
+            </span>
+          </div>
+        }
+      </app-carousel>
+    </section>
+  }
+
+  @if (p.cast.series.length) {
+    <section class="section">
+      <h2>Television <small>{{ plural(p.cast.series.length, 'Series', 'Series') }} with Cast credits</small></h2>
+      <app-carousel label="Television" [wide]="true">
+        @for (s of p.cast.series; track s.id) {
+          <div class="card">
+            <a [routerLink]="['/series', s.id]" tabindex="-1">
+              <app-record-image kind="series" shape="still" [name]="s.title" [image]="s.image" />
+            </a>
+            <a class="n" [routerLink]="['/series', s.id]">{{ s.title }}</a>
+            @if (s.onlyEpisode; as e) {
+              <a class="e" [routerLink]="['/episodes', e.id]">{{ episodeLabel(e) }}</a>
+            }
+            <span class="s">
+              as
+              @for (c of s.characters; track c.id + voice(c); let last = $last) {
+                <a [routerLink]="['/characters', c.id]">{{ c.name }}</a>{{ voice(c) }}{{ last ? '' : ' / ' }}
+              }
+              @if (s.episodeCount > 1) {
+                · {{ plural(s.episodeCount, 'episode') }}
+              }
+              @if (s.startYear) {
+                · {{ yearRange(s.startYear, s.endYear) }}
+              }
+            </span>
+          </div>
+        }
+      </app-carousel>
+    </section>
+  }
+
+  @if (p.crew.movies.length || p.crew.series.length) {
+    <section class="section">
+      <h2>
+        Behind the camera
+        <small>{{ plural(p.crew.movies.length + p.crew.series.length, 'title') }} with Crew credits</small>
+      </h2>
+      <app-carousel label="Behind the camera">
+        @for (m of p.crew.movies; track m.id) {
+          <div class="card">
+            <a [routerLink]="['/movies', m.id]" tabindex="-1">
+              <app-record-image kind="movie" [name]="m.title" [image]="m.image" />
+            </a>
+            <a class="n" [routerLink]="['/movies', m.id]">{{ m.title }}</a>
+            <span class="s">{{ m.roles.join(', ') }}{{ m.year ? ' · ' + m.year : '' }}</span>
+          </div>
+        }
+        @for (s of p.crew.series; track s.id) {
+          <div class="card">
+            <a [routerLink]="['/series', s.id]" tabindex="-1">
+              <app-record-image kind="series" [name]="s.title" [image]="s.image" />
+            </a>
+            <a class="n" [routerLink]="['/series', s.id]">{{ s.title }}</a>
+            @if (s.onlyEpisode; as e) {
+              <a class="e" [routerLink]="['/episodes', e.id]">{{ episodeLabel(e) }}</a>
+            }
+            <span class="s">
+              {{ s.roles.join(', ') }}
+              @if (s.episodeCount > 1) {
+                · {{ plural(s.episodeCount, 'episode') }}
+              }
+              @if (s.startYear) {
+                · {{ yearRange(s.startYear, s.endYear) }}
+              }
+            </span>
+          </div>
+        }
+      </app-carousel>
+    </section>
+  }
+
+  @if (facts().length) {
+    <section class="section">
+      <h2>At a glance</h2>
+      <dl class="facts">
+        @for (f of facts(); track f.label) {
+          <div>
+            <dt>{{ f.label }}</dt>
+            <dd>{{ f.value }}</dd>
+          </div>
+        }
+      </dl>
+    </section>
+  }
+
+  @if (billing().length) {
+    <app-billing [groups]="billing()" />
+  }
+} @else {
+  <app-page-status kind="Person" [error]="page.error()" />
+}

@@ -1,0 +1,19 @@
+<button type="button" class="car-btn prev" aria-label="Previous" [disabled]="atStart()" (click)="step(-1)">
+  ‹
+</button>
+<button type="button" class="car-btn next" aria-label="Next" [disabled]="atEnd()" (click)="step(1)">›</button>
+
+<div #rail class="rail" role="region" [attr.aria-label]="label()" tabindex="0" (scroll)="update()">
+  <ng-content />
+</div>
+
+<div class="car-dots">
+  @for (page of pages(); track page) {
+    <button
+      type="button"
+      [attr.aria-label]="'Page ' + (page + 1) + ' of ' + pages().length"
+      [attr.aria-current]="page === current()"
+      (click)="goTo(page)"
+    ></button>
+  }
+</div>

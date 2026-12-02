@@ -1,0 +1,116 @@
+// Ported from prototype variant B: scroll-snap rail, paging arrows, edge fades, position dots.
+:host {
+  position: relative;
+  display: block;
+  --card-width: 150px;
+}
+:host(.wide) {
+  --card-width: 260px;
+}
+
+// Edge fades: hidden at the end the rail is scrolled to.
+:host::before,
+:host::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 34px;
+  width: 70px;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+:host::before {
+  left: 0;
+  background: linear-gradient(90deg, var(--velvet), transparent);
+}
+:host::after {
+  right: 0;
+  background: linear-gradient(270deg, var(--velvet), transparent);
+}
+:host(.at-start)::before,
+:host(.at-end)::after {
+  opacity: 0;
+}
+
+.rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: var(--card-width);
+  gap: 16px;
+  overflow-x: auto;
+  padding: 4px 2px 6px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  // Cards are projected, so only their snap point is set here; the rest is global (.card).
+  > ::ng-deep * {
+    scroll-snap-align: start;
+  }
+}
+
+.car-btn {
+  position: absolute;
+  top: calc(50% - 40px);
+  z-index: 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--amber);
+  background: rgba(20, 6, 10, 0.85);
+  color: var(--amber);
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  padding: 0 0 4px;
+  transition:
+    opacity 0.2s,
+    background 0.2s;
+  &:hover {
+    background: var(--amber);
+    color: var(--shadow);
+  }
+  &[disabled] {
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+.prev {
+  left: -6px;
+}
+.next {
+  right: -6px;
+}
+
+.car-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  height: 34px;
+  align-items: center;
+  button {
+    width: 22px;
+    height: 4px;
+    padding: 0;
+    border: 0;
+    border-radius: 2px;
+    background: var(--plum);
+    cursor: pointer;
+    transition: width 0.2s;
+    &[aria-current='true'] {
+      background: var(--amber);
+      width: 34px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rail {
+    scroll-behavior: auto;
+  }
+}

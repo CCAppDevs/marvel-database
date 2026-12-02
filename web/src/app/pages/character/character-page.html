@@ -1,0 +1,124 @@
+@if (character(); as c) {
+  <app-hero kind="character" [name]="c.name" [image]="c.image">
+    <div class="hero-meta">
+      @if (c.isHero) {
+        <span class="badge">Hero</span>
+      }
+      @if (c.realName) {
+        <span>Real name <b>{{ c.realName }}</b></span>
+      }
+      @if (c.species) {
+        <span>Species <b>{{ c.species.name }}</b></span>
+      }
+      @if (c.teams.length) {
+        <span>
+          {{ c.teams.length === 1 ? 'Team' : 'Teams' }}
+          @for (t of c.teams; track t.id; let last = $last) {
+            <b>{{ t.name }}</b>{{ last ? '' : ', ' }}
+          }
+        </span>
+      }
+    </div>
+    @if (c.description) {
+      <p class="hero-lede">{{ c.description }}</p>
+    }
+  </app-hero>
+
+  @if (c.appearances.movies.length) {
+    <section class="section">
+      <h2>Movies <small>{{ plural(c.appearances.movies.length, 'Movie') }}</small></h2>
+      <app-carousel label="Movies">
+        @for (m of c.appearances.movies; track m.id) {
+          <div class="card">
+            <a [routerLink]="['/movies', m.id]" tabindex="-1">
+              <app-record-image kind="movie" [name]="m.title" [image]="m.image" />
+            </a>
+            <a class="n" [routerLink]="['/movies', m.id]">{{ m.title }}</a>
+            <span class="s">
+              @for (p of m.people; track p.id + voice(p); let last = $last) {
+                <a [routerLink]="['/people', p.id]">{{ p.name }}</a>{{ voice(p) }}{{ last ? '' : ' / ' }}
+              }
+              @if (m.year) {
+                · {{ m.year }}
+              }
+            </span>
+          </div>
+        }
+      </app-carousel>
+    </section>
+  }
+
+  @if (c.appearances.series.length) {
+    <section class="section">
+      <h2>Television <small>{{ plural(c.appearances.series.length, 'Series', 'Series') }}</small></h2>
+      <app-carousel label="Television" [wide]="true">
+        @for (s of c.appearances.series; track s.id) {
+          <div class="card">
+            <a [routerLink]="['/series', s.id]" tabindex="-1">
+              <app-record-image kind="series" shape="still" [name]="s.title" [image]="s.image" />
+            </a>
+            <a class="n" [routerLink]="['/series', s.id]">{{ s.title }}</a>
+            @if (s.onlyEpisode; as e) {
+              <a class="e" [routerLink]="['/episodes', e.id]">{{ episodeLabel(e) }}</a>
+            }
+            <span class="s">
+              @for (p of s.people; track p.id + voice(p); let last = $last) {
+                <a [routerLink]="['/people', p.id]">{{ p.name }}</a>{{ voice(p) }}{{ last ? '' : ' / ' }}
+              }
+              @if (s.episodeCount > 1) {
+                · {{ plural(s.episodeCount, 'episode') }}
+              }
+              @if (s.startYear) {
+                · {{ yearRange(s.startYear, s.endYear) }}
+              }
+            </span>
+          </div>
+        }
+      </app-carousel>
+    </section>
+  }
+
+  @if (c.deaths.length || c.resurrections.length) {
+    <section class="section">
+      <h2>Fate</h2>
+      <dl class="facts">
+        @for (d of c.deaths; track $index) {
+          <div>
+            <dt>
+              Died in <a [routerLink]="['/movies', d.movie.id]">{{ d.movie.name }}</a>
+              @if (d.manner) {
+                ({{ d.manner }})
+              }
+            </dt>
+            <dd class="prose">
+              {{ sentence(d.cause ?? 'Cause unknown') }}
+              @if (d.killedBy; as k) {
+                Killed by <a [routerLink]="['/characters', k.id]">{{ k.name }}</a>.
+              }
+            </dd>
+          </div>
+        }
+        @for (r of c.resurrections; track r.movie.id) {
+          <div>
+            <dt>Returned in</dt>
+            <dd><a [routerLink]="['/movies', r.movie.id]">{{ r.movie.name }}</a></dd>
+          </div>
+        }
+      </dl>
+    </section>
+  }
+
+  <section class="section">
+    <h2>At a glance</h2>
+    <dl class="facts">
+      @for (f of facts(); track f.label) {
+        <div>
+          <dt>{{ f.label }}</dt>
+          <dd>{{ f.value }}</dd>
+        </div>
+      }
+    </dl>
+  </section>
+} @else {
+  <app-page-status kind="Character" [error]="page.error()" />
+}

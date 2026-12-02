@@ -1,39 +1,229 @@
-// Include theming for Angular Material with `mat.theme()`.
-// This Sass mixin will define CSS variables that are used for styling Angular Material
-// components according to the Material 3 design spec.
-// Learn more about theming and how to use it for your application's
-// custom components at https://material.angular.dev/guide/theming
+// Movie theme (issue #4, prototype variant B): theatre velvet, screen silver, marquee amber.
+// Global rules here are the shared vocabulary for page templates: sections, cards, facts,
+// hero meta/lede/actions and buttons. Components style only their own chrome.
 @use '@angular/material' as mat;
 
 html {
-  height: 100%;
   @include mat.theme(
     (
       color: (
-        primary: mat.$azure-palette,
-        tertiary: mat.$blue-palette,
+        theme-type: dark,
+        primary: mat.$orange-palette,
       ),
-      typography: Roboto,
+      typography: 'Archivo Narrow',
       density: 0,
     )
   );
+
+  --velvet: #2b0b14; // page background
+  --velvet-deep: #1d070d; // panels, image wells
+  --shadow: #14060a; // poster shadow, text on amber
+  --silver: #ece9e4; // body text
+  --amber: #ffc857; // accents, links on hover, buttons
+  --plum: #6b2a3a;
+  --mauve: #8a5a66;
+  --meta: #cfc6c2; // secondary text
+  --muted: #b9aaa7; // tertiary text
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-body: 'Archivo Narrow', 'Arial Narrow', sans-serif;
+
+  // Nav height (80px) plus the 32px gap every page keeps below it.
+  --below-nav: 112px;
+  --gutter: 40px;
+
+  @media (max-width: 760px) {
+    --below-nav: 98px; // 66px nav + 32px
+    --gutter: 18px;
+  }
 }
 
 body {
-  // Default the application to a light color theme. This can be changed to
-  // `dark` to enable the dark color theme, or to `light dark` to defer to the
-  // user's system settings.
-  color-scheme: light;
-
-  // Set a default background, font and text colors for the application using
-  // Angular Material's system-level CSS variables. Learn more about these
-  // variables at https://material.angular.dev/guide/system-variables
-  background-color: var(--mat-sys-surface);
-  color: var(--mat-sys-on-surface);
-  font: var(--mat-sys-body-medium);
-
-  // Reset the user agent margin.
+  color-scheme: dark;
   margin: 0;
-  height: 100%;
+  min-height: 100vh;
+  background: var(--velvet);
+  color: var(--silver);
+  font: 17px/1.5 var(--font-body);
 }
-/* You can add global styles to this file, and also import other style files */
+
+a {
+  color: inherit;
+  text-decoration: none;
+  &:hover {
+    color: var(--amber);
+  }
+}
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+// ---- page sections -----------------------------------------------------------
+.page-title {
+  font: 400 clamp(56px, 9vw, 96px) / 0.9 var(--font-display);
+  margin: 0 0 16px;
+}
+.section {
+  padding: 30px var(--gutter) 10px;
+  max-width: 1400px;
+  h2 {
+    font: 400 34px/1 var(--font-display);
+    letter-spacing: 0.04em;
+    margin: 0 0 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+    small {
+      font: 15px var(--font-body);
+      color: var(--muted);
+      letter-spacing: 0;
+    }
+  }
+}
+// Pages without a hero start this far down; after .section so it wins over its padding.
+.page-top,
+.section.page-top {
+  padding-top: var(--below-nav);
+}
+.lede {
+  max-width: 62ch;
+  color: #ddd3cf;
+  font-size: 18px;
+  margin: 0 0 20px;
+}
+
+// ---- hero content (projected into <app-hero>) ----------------------------------
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  color: var(--meta);
+  font-size: 17px;
+  margin-bottom: 18px;
+  b {
+    color: var(--silver);
+    font-weight: 700;
+  }
+}
+.hero-lede {
+  @extend .lede;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--amber);
+  color: var(--shadow);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 13px;
+  align-self: center;
+}
+
+// ---- buttons -------------------------------------------------------------------
+.btn {
+  display: inline-block;
+  font: 500 15px/1 var(--font-body);
+  letter-spacing: 0.06em;
+  padding: 12px 22px;
+  border-radius: 999px;
+  border: 1px solid var(--amber);
+  background: var(--amber);
+  color: var(--shadow);
+  cursor: pointer;
+  &:hover {
+    color: var(--shadow);
+    filter: brightness(1.08);
+  }
+  &.ghost {
+    background: transparent;
+    color: var(--amber);
+    &:hover {
+      background: rgba(255, 200, 87, 0.12);
+    }
+  }
+  & + .btn {
+    margin-left: 10px;
+  }
+}
+
+// ---- cards (in carousels and walls) ------------------------------------------------
+.card {
+  font-size: 15px;
+  line-height: 1.3;
+  min-width: 0;
+  app-record-image {
+    margin-bottom: 8px;
+    transition: transform 0.2s;
+  }
+  &:hover app-record-image {
+    transform: translateY(-3px);
+  }
+  .n {
+    font-weight: 700;
+    display: block;
+  }
+  .s {
+    color: var(--muted);
+    display: block;
+    a:hover {
+      color: var(--amber);
+    }
+  }
+  .e {
+    display: block;
+    color: var(--meta);
+    font-size: 14px;
+    margin-top: 2px;
+  }
+}
+.wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 22px 16px;
+}
+
+// ---- facts grid: flex-wrap with grow, so the last row's cells stretch to fill it ----
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0;
+  > div {
+    flex: 1 1 200px;
+    background: var(--velvet);
+    padding: 14px 16px;
+    @media (max-width: 760px) {
+      flex-basis: 140px;
+    }
+  }
+  dt {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  dd {
+    margin: 0;
+    font: 400 30px/1.1 var(--font-display);
+    letter-spacing: 0.03em;
+    &.prose {
+      font: 17px/1.4 var(--font-body);
+      letter-spacing: 0;
+    }
+  }
+  a:hover {
+    color: var(--amber);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
